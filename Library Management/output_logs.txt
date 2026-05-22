@@ -1,0 +1,239 @@
+
+===== LIBRARY LOGIN =====
+1. Login
+2. Register
+3. Exit
+
+Enter choice : Username : Password : 
+Welcome admin
+
+===== LIBRARY MANAGEMENT =====
+1. Member Management
+2. Book Management
+3. Borrow Book
+4. Return Book
+5. Fine Management
+6. Reports
+7. Exit
+
+Enter choice : 
+===== MEMBER MANAGEMENT =====
+1. Add Member
+2. View All Members
+3. Search by Phone
+4. Search by Email
+5. Update Membership Status
+6. Deactivate Member
+7. Back
+
+Enter choice : 
+===== ALL MEMBERS =====
+
+ID: 1
+Name: ozi
+Email: ozi@gmail.com
+Phone: 1212121212
+Type: Student
+Status: Active
+Joined: 2026-05-17
+---
+ID: 2
+Name: Selena
+Email: selena@gmail.com
+Phone: 1234567654
+Type: Student
+Status: Active
+Joined: 2026-05-20
+---
+ID: 3
+Name: krishna
+Email: krishna@gmail.com
+Phone: 1234543212
+Type: Student
+Status: Active
+Joined: 2026-05-20
+---
+ID: 5
+Name: neha
+Email: neha@gmail.com
+Phone: 1234567864
+Type: Student
+Status: Active
+Joined: 2026-05-21
+---
+ID: 6
+Name: Alice Smith
+Email: alice@example.com
+Phone: 9876543210
+Type: Basic
+Status: Active
+Joined: 2026-05-22
+---
+ID: 7
+Name: Bob Jones
+Email: bob@example.com
+Phone: 8765432109
+Type: Student
+Status: Active
+Joined: 2026-05-22
+---
+
+===== MEMBER MANAGEMENT =====
+1. Add Member
+2. View All Members
+3. Search by Phone
+4. Search by Email
+5. Update Membership Status
+6. Deactivate Member
+7. Back
+
+Enter choice : 
+===== LIBRARY MANAGEMENT =====
+1. Member Management
+2. Book Management
+3. Borrow Book
+4. Return Book
+5. Fine Management
+6. Reports
+7. Exit
+
+Enter choice : 
+===== BOOK MANAGEMENT =====
+1. Add Book
+2. View Books
+3. View Available Books
+4. Search Books
+5. Mark Copy Damaged/Unavailable
+6. Back
+
+Enter choice : 
+Available Categories (Enter 0 for All Books):
+1. Fiction
+2. Technology
+3. Science
+4. Science Fiction
+5. Biography
+
+Enter Category Id : 
+===== AVAILABLE BOOKS =====
+ID: 2 | Title: The Girl on the Train | Author: Ruskin Bond | Available: 4
+ID: 4 | Title: Angels and Demons | Author: Dan Brown | Available: 9
+ID: 5 | Title: The silent patient | Author: Alex Michaelides | Available: 14
+ID: 6 | Title: Dune | Author: Frank Herbert | Available: 1
+ID: 7 | Title: Steve Jobs | Author: Walter Isaacson | Available: 1
+ID: 8 | Title: The Great Gatsby | Author: F. Scott Fitzgerald | Available: 3
+ID: 9 | Title: To Kill a Mockingbird | Author: Harper Lee | Available: 3
+ID: 10 | Title: 1984 | Author: George Orwell | Available: 3
+ID: 11 | Title: Pride and Prejudice | Author: Jane Austen | Available: 3
+ID: 12 | Title: The Catcher in the Rye | Author: J.D. Salinger | Available: 3
+ID: 13 | Title: Clean Code | Author: Robert C. Martin | Available: 3
+ID: 14 | Title: The Pragmatic Programmer | Author: Andrew Hunt | Available: 3
+ID: 15 | Title: Design Patterns | Author: Erich Gamma | Available: 3
+ID: 16 | Title: Refactoring | Author: Martin Fowler | Available: 3
+ID: 17 | Title: Code Complete | Author: Steve McConnell | Available: 3
+ID: 18 | Title: A Brief History of Time | Author: Stephen Hawking | Available: 3
+ID: 19 | Title: The Selfish Gene | Author: Richard Dawkins | Available: 3
+ID: 20 | Title: Cosmos | Author: Carl Sagan | Available: 3
+ID: 21 | Title: Sapiens | Author: Yuval Noah Harari | Available: 3
+ID: 22 | Title: Thinking, Fast and Slow | Author: Daniel Kahneman | Available: 3
+ID: 23 | Title: Foundation | Author: Isaac Asimov | Available: 3
+ID: 24 | Title: Neuromancer | Author: William Gibson | Available: 3
+ID: 25 | Title: Snow Crash | Author: Neal Stephenson | Available: 3
+ID: 26 | Title: The Martian | Author: Andy Weir | Available: 3
+ID: 27 | Title: Ender's Game | Author: Orson Scott Card | Available: 3
+ID: 28 | Title: The Diary of a Young Girl | Author: Anne Frank | Available: 3
+ID: 29 | Title: Long Walk to Freedom | Author: Nelson Mandela | Available: 3
+ID: 30 | Title: The Autobiography of Malcolm X | Author: Malcolm X | Available: 3
+ID: 31 | Title: Einstein: His Life and Universe | Author: Walter Isaacson | Available: 3
+ID: 32 | Title: Alexander Hamilton | Author: Ron Chernow | Available: 3
+ID: 33 | Title: The blue umbrella | Author: Ruskin Bond | Available: 15
+
+===== BOOK MANAGEMENT =====
+1. Add Book
+2. View Books
+3. View Available Books
+4. Search Books
+5. Mark Copy Damaged/Unavailable
+6. Back
+
+Enter choice : 
+===== LIBRARY MANAGEMENT =====
+1. Member Management
+2. Book Management
+3. Borrow Book
+4. Return Book
+5. Fine Management
+6. Reports
+7. Exit
+
+Enter choice : 
+===== REPORTS =====
+1. Books Currently Borrowed
+2. Overdue Books
+3. Members With Pending Fines
+4. Most Borrowed Books
+5. Available Books By Category
+6. Member Borrowing History
+7. Back
+
+Enter choice : 
+===== BOOKS CURRENTLY BORROWED =====
+Total Borrowed: 5
+
+ID: 3
+Member: ozi
+Book: The Girl on the Train
+Borrowed: 2026-05-20
+Due: 2026-05-30
+---
+ID: 4
+Member: krishna
+Book: The Girl on the Train
+Borrowed: 2026-05-21
+Due: 2026-05-31
+---
+ID: 6
+Member: krishna
+Book: Angels and Demons
+Borrowed: 2026-05-22
+Due: 2026-06-01
+---
+ID: 7
+Member: krishna
+Book: The silent patient
+Borrowed: 2026-05-22
+Due: 2026-06-01
+---
+ID: 8
+Member: Alice Smith
+Book: Dune
+Borrowed: 2026-05-12
+Due: 2026-05-19
+---
+
+===== REPORTS =====
+1. Books Currently Borrowed
+2. Overdue Books
+3. Members With Pending Fines
+4. Most Borrowed Books
+5. Available Books By Category
+6. Member Borrowing History
+7. Back
+
+Enter choice : 
+===== LIBRARY MANAGEMENT =====
+1. Member Management
+2. Book Management
+3. Borrow Book
+4. Return Book
+5. Fine Management
+6. Reports
+7. Exit
+
+Enter choice : 
+===== LIBRARY LOGIN =====
+1. Login
+2. Register
+3. Exit
+
+Enter choice : 

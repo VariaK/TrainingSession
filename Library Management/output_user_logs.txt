@@ -1,0 +1,279 @@
+
+===== LIBRARY LOGIN =====
+1. Login
+2. Register
+3. Exit
+
+Enter choice : Name : Email : Phone : 
+Membership Types:
+1. Basic
+2. Student
+3. Premium
+Select Membership Type (1-3): Username : Password : 
+Registration Successful
+
+===== LIBRARY LOGIN =====
+1. Login
+2. Register
+3. Exit
+
+Enter choice : Username : Password : 
+Welcome johndoe
+
+===== MEMBER MENU =====
+1. View Books
+2. Borrow Book
+3. Return Book
+4. View My Borrowings
+5. View My Profile
+6. Reports
+7. Fine Management
+8. Logout
+
+Enter choice : 
+Available Categories (Enter 0 for All Books):
+1. Fiction
+2. Technology
+3. Science
+4. Science Fiction
+5. Biography
+
+Enter Category Id : 
+===== BOOKS =====
+ID: 1 | Title: Atomic Habits | Author: James Clear | Category: Fiction | Copies: 0
+ID: 2 | Title: The Girl on the Train | Author: Ruskin Bond | Category: Technology | Copies: 6
+ID: 4 | Title: Angels and Demons | Author: Dan Brown | Category: Science | Copies: 10
+ID: 5 | Title: The silent patient | Author: Alex Michaelides | Category: Fiction | Copies: 15
+ID: 6 | Title: Dune | Author: Frank Herbert | Category: Science Fiction | Copies: 2
+ID: 7 | Title: Steve Jobs | Author: Walter Isaacson | Category: Biography | Copies: 1
+ID: 8 | Title: The Great Gatsby | Author: F. Scott Fitzgerald | Category: Fiction | Copies: 3
+ID: 9 | Title: To Kill a Mockingbird | Author: Harper Lee | Category: Fiction | Copies: 3
+ID: 10 | Title: 1984 | Author: George Orwell | Category: Fiction | Copies: 3
+ID: 11 | Title: Pride and Prejudice | Author: Jane Austen | Category: Fiction | Copies: 3
+ID: 12 | Title: The Catcher in the Rye | Author: J.D. Salinger | Category: Fiction | Copies: 3
+ID: 13 | Title: Clean Code | Author: Robert C. Martin | Category: Technology | Copies: 3
+ID: 14 | Title: The Pragmatic Programmer | Author: Andrew Hunt | Category: Technology | Copies: 3
+ID: 15 | Title: Design Patterns | Author: Erich Gamma | Category: Technology | Copies: 3
+ID: 16 | Title: Refactoring | Author: Martin Fowler | Category: Technology | Copies: 3
+ID: 17 | Title: Code Complete | Author: Steve McConnell | Category: Technology | Copies: 3
+ID: 18 | Title: A Brief History of Time | Author: Stephen Hawking | Category: Science | Copies: 3
+ID: 19 | Title: The Selfish Gene | Author: Richard Dawkins | Category: Science | Copies: 3
+ID: 20 | Title: Cosmos | Author: Carl Sagan | Category: Science | Copies: 3
+ID: 21 | Title: Sapiens | Author: Yuval Noah Harari | Category: Science | Copies: 3
+ID: 22 | Title: Thinking, Fast and Slow | Author: Daniel Kahneman | Category: Science | Copies: 3
+ID: 23 | Title: Foundation | Author: Isaac Asimov | Category: Science Fiction | Copies: 3
+ID: 24 | Title: Neuromancer | Author: William Gibson | Category: Science Fiction | Copies: 3
+ID: 25 | Title: Snow Crash | Author: Neal Stephenson | Category: Science Fiction | Copies: 3
+ID: 26 | Title: The Martian | Author: Andy Weir | Category: Science Fiction | Copies: 3
+ID: 27 | Title: Ender's Game | Author: Orson Scott Card | Category: Science Fiction | Copies: 3
+ID: 28 | Title: The Diary of a Young Girl | Author: Anne Frank | Category: Biography | Copies: 3
+ID: 29 | Title: Long Walk to Freedom | Author: Nelson Mandela | Category: Biography | Copies: 3
+ID: 30 | Title: The Autobiography of Malcolm X | Author: Malcolm X | Category: Biography | Copies: 3
+ID: 31 | Title: Einstein: His Life and Universe | Author: Walter Isaacson | Category: Biography | Copies: 3
+ID: 32 | Title: Alexander Hamilton | Author: Ron Chernow | Category: Biography | Copies: 3
+ID: 33 | Title: The blue umbrella | Author: Ruskin Bond | Category: Fiction | Copies: 15
+
+===== MEMBER MENU =====
+1. View Books
+2. Borrow Book
+3. Return Book
+4. View My Borrowings
+5. View My Profile
+6. Reports
+7. Fine Management
+8. Logout
+
+Enter choice : 
+===== BORROW BOOK =====
+
+Available Categories:
+1. Fiction
+2. Technology
+3. Science
+4. Science Fiction
+5. Biography
+
+Enter Category Id : 
+===== AVAILABLE BOOKS IN CATEGORY 1 =====
+Book ID: 5 | Title: The silent patient | Author: Alex Michaelides | Available Copies: 14
+Book ID: 8 | Title: The Great Gatsby | Author: F. Scott Fitzgerald | Available Copies: 3
+Book ID: 9 | Title: To Kill a Mockingbird | Author: Harper Lee | Available Copies: 3
+Book ID: 10 | Title: 1984 | Author: George Orwell | Available Copies: 3
+Book ID: 11 | Title: Pride and Prejudice | Author: Jane Austen | Available Copies: 3
+Book ID: 12 | Title: The Catcher in the Rye | Author: J.D. Salinger | Available Copies: 3
+Book ID: 33 | Title: The blue umbrella | Author: Ruskin Bond | Available Copies: 15
+
+Enter Book Id to Borrow : 
+Book Borrowed Successfully
+Borrowing Id : 9
+Due Date : 2026-06-01
+
+===== MEMBER MENU =====
+1. View Books
+2. Borrow Book
+3. Return Book
+4. View My Borrowings
+5. View My Profile
+6. Reports
+7. Fine Management
+8. Logout
+
+Enter choice : 
+===== RETURN BOOK =====
+
+Active Borrowings:
+Borrowing ID: 9 | Book: The Great Gatsby | Due Date: 2026-06-01
+
+Enter Borrowing Id to return : 
+Book Returned Successfully
+Fine Amount : ₹0.00
+
+===== MEMBER MENU =====
+1. View Books
+2. Borrow Book
+3. Return Book
+4. View My Borrowings
+5. View My Profile
+6. Reports
+7. Fine Management
+8. Logout
+
+Enter choice : 
+===== MY BORROWINGS =====
+9 | The Great Gatsby | Returned | Due : 01/06/2026 6:11:49 PM
+
+===== MEMBER MENU =====
+1. View Books
+2. Borrow Book
+3. Return Book
+4. View My Borrowings
+5. View My Profile
+6. Reports
+7. Fine Management
+8. Logout
+
+Enter choice : 
+===== MY PROFILE =====
+ID: 8
+Name: John Doe
+Email: john@test.com
+Phone: 5554443333
+Type: Student
+Status: Active
+Joined: 2026-05-22
+
+===== MEMBER MENU =====
+1. View Books
+2. Borrow Book
+3. Return Book
+4. View My Borrowings
+5. View My Profile
+6. Reports
+7. Fine Management
+8. Logout
+
+Enter choice : 
+===== REPORTS =====
+1. Most Borrowed Books
+2. My Pending Fines
+3. Back
+
+Enter choice : 
+===== TOP 5 MOST BORROWED BOOKS =====
+
+1. The Girl on the Train
+   Author: Ruskin Bond
+   Times Borrowed: 5
+   ---
+2. Angels and Demons
+   Author: Dan Brown
+   Times Borrowed: 1
+   ---
+3. The silent patient
+   Author: Alex Michaelides
+   Times Borrowed: 1
+   ---
+4. Dune
+   Author: Frank Herbert
+   Times Borrowed: 1
+   ---
+5. The Great Gatsby
+   Author: F. Scott Fitzgerald
+   Times Borrowed: 1
+   ---
+
+===== REPORTS =====
+1. Most Borrowed Books
+2. My Pending Fines
+3. Back
+
+Enter choice : 
+===== MY PENDING FINES =====
+Total Pending Fine: ₹0
+
+You have no pending fines.
+
+===== REPORTS =====
+1. Most Borrowed Books
+2. My Pending Fines
+3. Back
+
+Enter choice : 
+===== MEMBER MENU =====
+1. View Books
+2. Borrow Book
+3. Return Book
+4. View My Borrowings
+5. View My Profile
+6. Reports
+7. Fine Management
+8. Logout
+
+Enter choice : 
+===== FINE MANAGEMENT =====
+1. View Pending Fines
+2. Pay Fine
+3. View Fine History
+4. Back
+
+Enter choice : 
+===== PENDING FINES FOR John Doe =====
+Total Pending: ₹0
+
+No pending fines.
+
+===== FINE MANAGEMENT =====
+1. View Pending Fines
+2. Pay Fine
+3. View Fine History
+4. Back
+
+Enter choice : 
+===== FINE HISTORY FOR John Doe =====
+
+No fine history.
+
+===== FINE MANAGEMENT =====
+1. View Pending Fines
+2. Pay Fine
+3. View Fine History
+4. Back
+
+Enter choice : 
+===== MEMBER MENU =====
+1. View Books
+2. Borrow Book
+3. Return Book
+4. View My Borrowings
+5. View My Profile
+6. Reports
+7. Fine Management
+8. Logout
+
+Enter choice : 
+===== LIBRARY LOGIN =====
+1. Login
+2. Register
+3. Exit
+
+Enter choice : 
