@@ -1,0 +1,63 @@
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio Code files
+.vscode/
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Project-specific logs (found in your project root)
+output_logs.txt
+output_user_logs.txt
+
+## NuGet Packages
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+## Entity Framework and Databases
+*.db
+*.db-shm
+*.db-wal
+
+## Operating System Files
+.DS_Store
+Thumbs.db
+
+## Others
+*.cache
+*.bak
+*.tmp
+*.swp
+*~
+
+## Publishing
+*.publish.xml
+*.pubxml
+*.pubxml.user
+
+## Test Results
+TestResults/

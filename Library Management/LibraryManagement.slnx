@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LibManageBLLibrary/LibManageBLLibrary.csproj" />
+  <Project Path="LibManageDALLibrary/LibManageDALLibrary.csproj" />
+  <Project Path="LibManageFEApplication/LibManageFEApplication.csproj" />
+  <Project Path="LibManageModelLibrary/LibManageModelLibrary.csproj" />
+</Solution>
