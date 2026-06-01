@@ -1,0 +1,275 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: #281C59;
+    font-family: 'Playfair Display', serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.bodycontent{
+    display: flex;
+  flex-direction: column;
+
+}
+
+.topbar{
+    background-color:#9FA1FF;
+    height: 80px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.left-top-bar a {
+    color: #281C59;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2em;
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.left-top-bar a:hover {
+    color: #ffffff;
+}
+
+.right-top-bar-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-right: 20px;
+}
+
+.right-top-bar-nav a {
+    color: #281C59;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.right-top-bar-nav a:hover {
+    color: #ffffff;
+}
+.content{
+    background-color: #ced0f2;
+      min-height: 100dvh;
+}
+.summary-with-img{
+    margin-top: 10px;
+    display: grid;
+    /* grid-template: 1fr 1fr /2fr 2fr; */
+      grid-template-areas:
+    "header header"
+    "content  picture";
+     grid-template-columns: 3fr 1fr;
+  gap: 3px;
+
+  padding: 5px;
+}
+.heading{
+    grid-area: header;
+}
+.summary {
+    grid-area: content;
+    padding: 50px;
+}
+.img {
+    grid-area: picture;
+    
+}
+.summary-with-img img{
+    height: 200px;
+    width: 200px;
+    border-radius: 5px 30px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.summary-with-img img:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+section{
+    
+    h1 {
+        font-family: 'Bentham', serif;
+    }
+    h2 {
+        font-family: 'Raleway', sans-serif;
+    }
+    p { font-family: 'Playfair Display', serif; }
+    padding-left: 15px;
+}
+
+
+.wrapper {
+  
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-info {
+  
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-text {
+  
+  flex-grow: 1;
+}
+
+.product-text h1 {
+  margin: 0 0 10px 0;
+  padding: 0;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #281C59;
+  
+}
+
+.product-text h2 {
+  margin: 0 0 10px 0;
+  font-size: 0.9em;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: #8d8d8d;
+  letter-spacing: 0.1em;
+}
+
+.product-text p {
+  margin: 0; /* Reset margins */
+  color: #281C59;
+  line-height: 1.6em;
+  font-size: 1em;
+  font-weight: normal;
+  
+}
+
+.project-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.project-cards-container .wrapper {
+    margin: 0;
+    max-width: 300px;
+    flex: 1 1 300px;
+                       
+    min-width: 280px;
+}
+
+.about-me-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.about-me-cards-container .wrapper {
+    margin: 0;
+    max-width: 300px;
+    flex: 1 1 300px;
+                       
+    min-width: 280px;
+}
+
+.product-price-btn {
+  height: auto;
+  width: 100%;
+  margin-top: 17px;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-price-btn p {
+  display: inline-block;
+  position: static;
+  top: auto;
+  height: auto;
+  font-family: 'Trocchi', serif;
+  margin: 0;
+  font-size: 28px;
+  font-weight: lighter;
+  color: #474747;
+}
+
+span {
+  display: inline-block;
+  height: auto;
+  font-family: 'Suranna', serif;
+  font-size: 34px;
+}
+
+.product-price-btn button {
+  float: none;
+  display: inline-block;
+  height: 50px;
+  width: 176px;
+  margin: 0;
+  box-sizing: border-box;
+  border: transparent;
+  border-radius: 60px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #ffffff;
+  background-color: #9cebd5;
+  cursor: pointer;
+  outline: none;
+}
+
+.product-price-btn button:hover {
+  background-color: #79b0a1;
+}
+
+#carousel-section-content {
+    padding: 20px;
+    text-align: center;
+}
+
+#carouselExampleIndicators .carousel-item img {
+    max-width: 80%;
+    margin: 0 auto;
+    display: block;
+}
+
+.footer-content {
+    background-color: #9FA1FF;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 20px;
+    font-size: 0.9em;
+}
+
+.footer-links a {
+    color: #281C59;
+    text-decoration: none;
+    margin: 0 8px;
+}
