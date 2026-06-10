@@ -1,0 +1,72 @@
+<section class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-5">
+
+            <div class="card shadow">
+
+                <div class="card-body">
+
+                    <h2 class="text-center mb-4">
+                        SmartShop Login
+                    </h2>
+
+                    <form (ngSubmit)="onLogin()">
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Username
+                            </label>
+
+                            <input class="form-control" [formField]="loginForm.username">
+
+                            @for(error of loginForm.username().errors(); track error.message)
+                            {
+                            <div class="text-danger mt-1">
+                                {{error.message}}
+                            </div>
+                            }
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Password
+                            </label>
+
+                            <input type="password" class="form-control" [formField]="loginForm.password">
+                            @for(error of loginForm.password().errors(); track error.message)
+                            {
+                            <div class="text-danger mt-1">
+                                {{error.message}}
+                            </div>
+                            }
+
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100"
+                            [disabled]="progress() || loginForm().invalid()">
+                            @if(progress())
+                            {
+                            Loading...
+                            }
+                            @else
+                            {
+                            Login
+                            }
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
