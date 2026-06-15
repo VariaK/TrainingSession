@@ -1,0 +1,33 @@
+<div
+    style="background-color: #f7f7f7; padding: 20px; border: 1px solid #ddd; border-radius: 10px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);">
+    \n <h2 style="color: #333; margin-top: 0;">Executive Brief: Customer Loyalty Points System</h2>\n
+    <hr style="border: 1px solid #ccc; margin-bottom: 20px;">\n \n <h3 style="color: #337ab7; margin-top: 0;">1.
+        Functional Requirements</h3>\n <ul style="list-style: disc; padding: 0; margin: 0;">\n <li
+            style="margin-bottom: 10px;">The system must award customers <strong>1 point for every $1 spent</strong> on
+            the platform.</li>\n <li style="margin-bottom: 10px;">Customers must be able to <strong>view their current
+                point balance</strong> on their account dashboard.</li>\n <li style="margin-bottom: 10px;">During
+            checkout, users must have a <strong>toggle option to apply their available points</strong> to the current
+            cart total.</li>\n <li style="margin-bottom: 10px;">Admins need a <strong>backend interface to manually add
+                or deduct points</strong> from a specific user's account for customer service purposes.</li>\n </ul>\n
+    \n <h3 style="color: #337ab7; margin-top: 20px;">2. Non-functional Requirements</h3>\n <ul
+        style="list-style: disc; padding: 0; margin: 0;">\n <li style="margin-bottom: 10px;">The points balance
+            calculation must execute and display in under <strong>1.5 seconds</strong>.</li>\n <li
+            style="margin-bottom: 10px;">The database must <strong>securely encrypt all point transaction logs</strong>.
+        </li>\n <li style="margin-bottom: 10px;">The system needs to support up to <strong>5,000 concurrent
+                users</strong> during holiday sales without degrading performance.</li>\n </ul>\n \n <h3
+        style="color: #337ab7; margin-top: 20px;">3. Risks</h3>\n <ul style="list-style: disc; padding: 0; margin: 0;">
+        \n <li style="margin-bottom: 10px;">There is a risk of users finding a loophole to <strong>double-redeem
+                points</strong> if the checkout API is not strictly rate-limited.</li>\n <li
+            style="margin-bottom: 10px;">Migrating our old <strong>"VIP Discount" users</strong> to this new points
+            system might cause confusion and result in higher customer support tickets.</li>\n </ul>\n \n <h3
+        style="color: #337ab7; margin-top: 20px;">4. Assumptions</h3>\n <ul
+        style="list-style: disc; padding: 0; margin: 0;">\n <li style="margin-bottom: 10px;">We are assuming all users
+            interacting with the loyalty system are <strong>logged-in, registered users</strong> (guest checkouts do not
+            earn points).</li>\n <li style="margin-bottom: 10px;">The existing payment gateway (<strong>Stripe</strong>)
+            supports partial payments combined with point discounts.</li>\n </ul>\n \n <h3
+        style="color: #337ab7; margin-top: 20px;">5. Questions to Client</h3>\n <ul
+        style="list-style: disc; padding: 0; margin: 0;">\n <li style="margin-bottom: 10px;">Should points
+            <strong>expire after 12 months of inactivity</strong>?</li>\n <li style="margin-bottom: 10px;">What should
+            the exact <strong>monetary conversion rate</strong> be when redeeming points (e.g., 100 points = $1.00)?
+            Please advise on industry best practices.</li>\n </ul>\n
+</div>

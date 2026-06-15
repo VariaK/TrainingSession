@@ -1,0 +1,30 @@
+PROJECT: Customer Loyalty Points System
+DATE: October 24, 2024
+CLIENT: Acme Retail Corp
+AUTHOR: Jane Doe, Product Manager
+
+PROJECT OVERVIEW
+We need to build a new loyalty points system for our e-commerce platform to increase customer retention. Customers should earn points for every purchase and be able to use those points for discounts on future orders.
+
+FUNCTIONAL REQUIREMENTS
+1. The system must award customers 1 point for every $1 spent on the platform.
+2. Customers must be able to view their current point balance on their account dashboard.
+3. During checkout, users must have a toggle option to apply their available points to the current cart total.
+4. Admins need a backend interface to manually add or deduct points from a specific user's account for customer service purposes.
+
+NON-FUNCTIONAL REQUIREMENTS
+1. The points balance calculation must execute and display in under 1.5 seconds.
+2. The database must securely encrypt all point transaction logs.
+3. The system needs to support up to 5,000 concurrent users during holiday sales without degrading performance.
+
+ASSUMPTIONS
+- We are assuming all users interacting with the loyalty system are logged-in, registered users (guest checkouts do not earn points).
+- The existing payment gateway (Stripe) supports partial payments combined with point discounts.
+
+RISKS
+- There is a risk of users finding a loophole to double-redeem points if the checkout API is not strictly rate-limited.
+- Migrating our old "VIP Discount" users to this new points system might cause confusion and result in higher customer support tickets.
+
+PENDING QUESTIONS FOR AGENCY
+- Should points expire after 12 months of inactivity?
+- What should the exact monetary conversion rate be when redeeming points (e.g., 100 points = $1.00)? Please advise on industry best practices.

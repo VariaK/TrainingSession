@@ -1,0 +1,174 @@
+{
+  "name": "email read",
+  "nodes": [
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "simple": false,
+        "filters": {},
+        "options": {
+          "downloadAttachments": true
+        }
+      },
+      "type": "n8n-nodes-base.gmailTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        0,
+        0
+      ],
+      "id": "093a7715-52a0-4a6e-b5a8-74674289393c",
+      "name": "Gmail Trigger",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "KJQDa6dsIbXzm0IK",
+          "name": "Gmail account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "text",
+        "binaryPropertyName": "attachment_0",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        208,
+        0
+      ],
+      "id": "20052351-beda-4b7a-a440-8de50068d41b",
+      "name": "Extract from File"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.data }}",
+        "messages": {
+          "messageValues": [
+            {
+              "message": "You are an elite Business Analyst and IT Project Manager. Your job is to analyze incoming client requirements documents and distill them into a structured, highly professional executive brief.  Analyze the client requirement text provided in the User Message and extract the following five sections: 1. Functional Requirements 2. Non-functional Requirements 3. Risks 4. Assumptions 5. Questions to Client  OUTPUT FORMAT RULES: - Output ONLY valid HTML wrapped inside a clean container. Do not include standard markdown formatting outside of the HTML code block. - Do NOT include any conversational intro or outro text (e.g., \"Here is the summary,\" or \"Let me know if you need changes\"). Start directly with the HTML content. - Use clean, modern inline CSS styling for the HTML elements so it looks exceptional when read inside a Gmail inbox.  - Use a soft, professional color palette (such as deep blues, dark slates, and light gray backgrounds for alerts or blockquotes). - Format lists with clear bullet points (`<ul>` or `<ol>`) and use bolding (`<strong>`) on key phrases inside sentences to maximize readability. - If any of the five required sections are missing from the source text, do not omit the section header. Instead, use your professional domain expertise to infer potential entries for that category based on the project scope, and flag them explicitly as \"[Suggested by AI for Review]\"."
+            }
+          ]
+        },
+        "batching": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [
+        416,
+        0
+      ],
+      "id": "2945e7be-ca87-4408-aaee-140bae6ff133",
+      "name": "Basic LLM Chain"
+    },
+    {
+      "parameters": {
+        "model": "llama-3.3-70b-versatile",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+      "typeVersion": 1,
+      "position": [
+        384,
+        160
+      ],
+      "id": "15fd155a-24b4-4b51-898e-b031a2f997ef",
+      "name": "Groq Chat Model",
+      "credentials": {
+        "groqApi": {
+          "id": "v1wvW4ceQ36l4zPk",
+          "name": "Groq account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "kvaria312@gmail.com",
+        "subject": "=Automated Brief: New Requirement by client {{ $('Gmail Trigger').item.json.from.value[0].name }}",
+        "message": "={{ $json.text }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        768,
+        0
+      ],
+      "id": "7e395657-b48b-4342-a77f-e9fae51073fa",
+      "name": "Send a message",
+      "webhookId": "8548b1e3-9e75-41a9-97d6-60d6d373180c",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "KJQDa6dsIbXzm0IK",
+          "name": "Gmail account 2"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Gmail Trigger": {
+      "main": [
+        [
+          {
+            "node": "Extract from File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract from File": {
+      "main": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Groq Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Basic LLM Chain": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "d6508f0e-66f2-4fb8-98d1-5267bd7a0e45",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "c3ce9ef53572148ad0115d551dc5b451ac7141df5b2ca6d484b01524c2537e77"
+  },
+  "id": "jBcEjmqfWVVrnotf",
+  "tags": []
+}
